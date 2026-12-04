@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1920" width="100%" height="100%">
+  <defs>
+    <linearGradient id="larva-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <!-- Cyber shield hexagon -->
+  <polygon points="960,180 1635,570 1635,1350 960,1740 285,1350 285,570" 
+           fill="none" stroke="url(#larva-gradient)" stroke-width="80" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- Corner ticks -->
+  <line x1="960" y1="180" x2="960" y2="280" stroke="#8b5cf6" stroke-width="28" stroke-linecap="round"/>
+  <line x1="960" y1="1740" x2="960" y2="1640" stroke="#8b5cf6" stroke-width="28" stroke-linecap="round"/>
+  <line x1="1635" y1="570" x2="1548" y2="620" stroke="#8b5cf6" stroke-width="28" stroke-linecap="round"/>
+  <line x1="1635" y1="1350" x2="1548" y2="1300" stroke="#8b5cf6" stroke-width="28" stroke-linecap="round"/>
+  <line x1="285" y1="570" x2="372" y2="620" stroke="#8b5cf6" stroke-width="28" stroke-linecap="round"/>
+  <line x1="285" y1="1350" x2="372" y2="1300" stroke="#8b5cf6" stroke-width="28" stroke-linecap="round"/>
+  <!-- Initials LRV -->
+  <text x="960" y="1030" text-anchor="middle" 
+        font-family="system-ui, -apple-system, sans-serif" 
+        font-weight="900" font-size="440" fill="url(#larva-gradient)" letter-spacing="14">LRV</text>
+  <!-- Cyber bar under initials -->
+  <rect x="780" y="1170" width="360" height="24" rx="12" fill="url(#larva-gradient)"/>
+</svg>

@@ -1,0 +1,17 @@
+{
+  "_comment": "Copy as config.json (or point elsewhere with the LARVA_CONFIG environment variable). This file only carries database and skill_dir; LLM and other settings come from environment variables or in-app settings.",
+
+  "_comment_database": "PostgreSQL connection. Precedence: environment variable LARVA_PG_DSN > database in this file. Pick one: (A) fill in component fields; (B) fill only database.dsn.",
+  "database": {
+    "dsn": "",
+    "host": "127.0.0.1",
+    "port": 5432,
+    "user": "larva",
+    "password": "change-me",
+    "dbname": "larva",
+    "sslmode": "disable"
+  },
+
+  "_comment_skill_dir": "Skill root directory (one skill per subdirectory, each with a SKILL.md). Precedence: LARVA_SKILL_DIR > this field > default (skills/ next to the executable).",
+  "skill_dir": ""
+}
